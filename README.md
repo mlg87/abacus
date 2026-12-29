@@ -6,6 +6,8 @@
 
 <p align="center">A terminal UI for a <a href="https://github.com/gastownhall/beads">beads</a> graph that dispatches <a href="https://omp.sh">omp</a> agents onto beads.</p>
 
+<p align="center"><a href="https://abacus.masoncod.es">abacus.masoncod.es</a></p>
+
 abacus shows every bead in a repo, including its parent/child hierarchy, its `blocks` edges, and whether it is ready. With one key it queues headless `omp` runs that work beads in their own git worktrees. Runs keep going after you quit, and abacus picks them back up on the next launch.
 
 ## Install
